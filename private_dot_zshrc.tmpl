@@ -98,6 +98,9 @@ export PATH="$VOLTA_HOME/bin:$PATH"
 # Editor
 export EDITOR=nvim
 
+# EDITOR に vi が含まれると zsh が viins で起動し、子シェルで ^F などが効かなくなるため emacs を明示する
+bindkey -e
+
 # direnv
 eval "$(direnv hook zsh)"
 
