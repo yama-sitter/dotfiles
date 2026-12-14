@@ -101,6 +101,11 @@ export EDITOR=nvim
 # EDITOR に vi が含まれると zsh が viins で起動し、子シェルで ^F などが効かなくなるため emacs を明示する
 bindkey -e
 
+# Herdr の起動元から NO_COLOR を継承すると、Claude Code の UI が白黒になる。
+if [[ ${HERDR_ENV:-} == 1 ]]; then
+  unset NO_COLOR
+fi
+
 # direnv
 eval "$(direnv hook zsh)"
 
