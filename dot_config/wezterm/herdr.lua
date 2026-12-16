@@ -29,6 +29,8 @@ config.font_size = 22
 config.font = wezterm.font_with_fallback({
   { family = "Hack Nerd Font" },
   { family = "0xProto" },
+  { family = "M+1Code Nerd Font" },
+  { family = "Hiragino Sans" },
   { family = "Apple Color Emoji" },
 })
 
